@@ -1,5 +1,4 @@
 { config, pkgs, ... }:
-
 {
   imports = [
     ./hardware-configuration.nix
@@ -56,6 +55,10 @@
     firefox
     p7zip
   ];
+
+  environment.shellAliases = {
+    nixapply = "~/nixos-config/apply.sh";
+  };
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
